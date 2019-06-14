@@ -8,4 +8,5 @@
 * 株式会社フィスコ仮想通貨取引所
 * テックビューロ株式会社
 
-出典：https://www.fsa.go.jp/menkyo/menkyoj/kasoutuka.pdf　（金融庁, ２０１９年6月11日現在）
+出典：https://www.fsa.go.jp/menkyo/menkyoj/kasoutuka.pdf
+（金融庁, ２０１９年6月11日現在）
