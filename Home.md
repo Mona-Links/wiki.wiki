@@ -1,6 +1,8 @@
-暗号資産取扱事業者（取引所/Exchange）
+# モナコインに関するリンクを集めたWiki
 
-日本/JAPAN
+## 暗号資産取扱事業者（取引所/Exchange）
+
+### 日本/JAPAN
 
 * [株式会社bitFlyer](https://bitflyer.com/)
 * [ビットバンク株式会社](https://bitbank.cc/)
@@ -11,3 +13,16 @@
 
 出典：https://www.fsa.go.jp/menkyo/menkyoj/kasoutuka.pdf
 （金融庁, 2019年6月11日現在）
+
+### その他の国/Other Country
+* Bittrex
+
+## ウォレット/Wallet
+Monacoin Core
+Electrum-mona
+Coinomi
+Mona-Wallet
+もにゃ
+Counterwallet-mona
+モナパレット
+Mpurse
