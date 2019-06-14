@@ -1,4 +1,5 @@
 暗号資産取扱事業者（取引所/Exchange）
+
 日本/JAPAN
 
 * [株式会社bitFlyer](https://bitflyer.com/)
